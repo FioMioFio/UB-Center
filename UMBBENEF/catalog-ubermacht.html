@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог Übermacht | Official Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="catalog.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <h2>Ü&B CENTER</h2>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#heritage">Heritage</a></li>
+                <li><a href="index.html#velocity">Velocity</a></li>
+                <li><a href="index.html#union">Union</a></li>
+                <li><a href="index.html#contact">Контакты</a></li>
+                <li><a href="configurator.html">Конфигуратор</a></li>
+                <li><a href="heritage.html">Наследие</a></li> <!-- Новая вкладка -->
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Каталог Übermacht -->
+    <section class="catalog-hero ubermacht-hero">
+        <div class="section-container">
+            <div class="catalog-header">
+                <h1>ÜBERMACHT</h1>
+                <p>Спортивная динамика и немецкая инженерия</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="catalog-main">
+        <div class="section-container">
+            <!-- Фильтры -->
+            <div class="catalog-filters">
+                <div class="filter-group">
+                    <span class="filter-label">Тип кузова:</span>
+                    <button class="filter-btn active">Все</button>
+                    <button class="filter-btn">Седаны</button>
+                    <button class="filter-btn">Купе</button>
+                    <button class="filter-btn">SUV</button>
+                    <button class="filter-btn">Спорткары</button>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">Сортировка:</span>
+                    <select class="sort-select">
+                        <option>По цене (возр.)</option>
+                        <option>По цене (убыв.)</option>
+                        <option>По названию</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Сетка моделей -->
+            <div class="models-grid" id="ubermacht-models">
+                <!-- Модели будут загружены через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ⬇️⬇️⬇️ ДОБАВЬ ЭТУ МОДАЛКУ ЗДЕСЬ ⬇️⬇️⬇️ -->
+<div id="buyModal" class="modal-overlay" style="display: none;">
+    <div class="modal-content buy-modal">
+        <div class="modal-header">
+            <h2>Покупка автомобиля</h2>
+            <button class="modal-close" onclick="closeBuyModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+            <form id="buyForm">
+                <div class="buy-summary">
+                    <h4 id="buyModelName">Schafter LWB</h4>
+                    <p id="buyModelPrice">$95,000</p>
+                </div>
+                
+                <div class="form-group">
+                    <label>Ваше RP имя*</label>
+                    <input type="text" id="buyCustomerName" required placeholder="Иван Иванов">
+                </div>
+                
+                <div class="form-group">
+                    <label>Discord*</label>
+                    <input type="text" id="buyCustomerDiscord" required placeholder="username#1234">
+                </div>
+                
+                <div class="form-group">
+                    <label>Примечание (необязательно)</label>
+                    <textarea id="buyCustomerComment" placeholder="Пожелания по времени, цвету и т.д."></textarea>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn" onclick="closeBuyModal()">Отмена</button>
+                    <button type="submit" class="submit-buy-btn">
+                        Купить за <span id="buyTotalPrice">$95,000</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<!-- ⬆️⬆️⬆️ КОНЕЦ МОДАЛКИ ⬆️⬆️⬆️ -->
+
+    <script src="catalog.js"></script>
+</body>
+</html>

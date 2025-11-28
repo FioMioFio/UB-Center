@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конфигуратор | Übermacht & Benefactor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="configurator.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <h2>Ü&B CENTER</h2>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#heritage">Heritage</a></li>
+                <li><a href="index.html#velocity">Velocity</a></li>
+                <li><a href="index.html#union">Union</a></li>
+                <li><a href="index.html#contact">Контакты</a></li>
+                <li><a href="configurator.html" class="active">Конфигуратор</a></li>
+                <li><a href="heritage.html">Наследие</a></li> <!-- Новая вкладка -->
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Главная секция конфигуратора -->
+    <section class="configurator-hero">
+        <div class="section-container">
+            <h1>КОНФИГУРАТОР АВТОМОБИЛЕЙ</h1>
+            <p>Соберите свой идеальный Übermacht или Benefactor</p>
+        </div>
+    </section>
+
+    <!-- Основной конфигуратор -->
+    <section class="configurator-main">
+        <div class="section-container">
+            <div class="configurator-layout">
+                <!-- Левая панель - выбор автомобиля и опций -->
+                <div class="config-sidebar">
+                    <!-- Выбор бренда -->
+                    <div class="config-step active" id="step-brand">
+                        <h3>ШАГ 1: ВЫБЕРИТЕ БРЕНД</h3>
+                        <div class="brand-selection">
+                            <div class="brand-option" data-brand="benefactor">
+                                <div class="brand-logo">B</div>
+                                <h4>Benefactor</h4>
+                                <p>Немецкая роскошь и инновации</p>
+                            </div>
+                            <div class="brand-option" data-brand="ubermacht">
+                                <div class="brand-logo">Ü</div>
+                                <h4>Übermacht</h4>
+                                <p>Спортивная динамика и элегантность</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Выбор модели -->
+                    <div class="config-step" id="step-model">
+                        <h3>ШАГ 2: ВЫБЕРИТЕ МОДЕЛЬ</h3>
+                        <div class="model-selection" id="model-selection">
+                            <!-- Модели будут подгружаться через JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Выбор апгрейдов -->
+                    <div class="config-step" id="step-upgrades">
+                        <h3>ШАГ 3: АПГРЕЙДЫ</h3>
+                        <div class="upgrades-selection">
+                            <!-- Двигатель -->
+                            <div class="upgrade-category">
+                                <h4>ДВИГАТЕЛЬ</h4>
+                                <div class="upgrade-options">
+                                    <div class="upgrade-option" data-upgrade="engine" data-level="1">
+                                        <span class="level">Уровень 1</span>
+                                        <span class="price">+ $5,000</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="engine" data-level="2">
+                                        <span class="level">Уровень 2</span>
+                                        <span class="price">+ $12,500</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="engine" data-level="3">
+                                        <span class="level">Уровень 3</span>
+                                        <span class="price">+ $25,000</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="engine" data-level="4">
+                                        <span class="level">Уровень 4</span>
+                                        <span class="price">+ $50,000</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Тормоза -->
+                            <div class="upgrade-category">
+                                <h4>ТОРМОЗА</h4>
+                                <div class="upgrade-options">
+                                    <div class="upgrade-option" data-upgrade="brakes" data-level="1">
+                                        <span class="level">Уровень 1</span>
+                                        <span class="price">+ $3,000</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="brakes" data-level="2">
+                                        <span class="level">Уровень 2</span>
+                                        <span class="price">+ $7,500</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="brakes" data-level="3">
+                                        <span class="level">Уровень 3</span>
+                                        <span class="price">+ $15,000</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="brakes" data-level="4">
+                                        <span class="level">Уровень 4</span>
+                                        <span class="price">+ $30,000</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Турбо -->
+                            <div class="upgrade-category">
+                                <h4>ТУРБО</h4>
+                                <div class="upgrade-options">
+                                    <div class="upgrade-option" data-upgrade="turbo" data-level="1">
+                                        <span class="level">Уровень 1</span>
+                                        <span class="price">+ $10,000</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="turbo" data-level="2">
+                                        <span class="level">Уровень 2</span>
+                                        <span class="price">+ $20,000</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="turbo" data-level="3">
+                                        <span class="level">Уровень 3</span>
+                                        <span class="price">+ $35,000</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="turbo" data-level="4">
+                                        <span class="level">Уровень 4</span>
+                                        <span class="price">+ $55,000</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Коробка передач -->
+                            <div class="upgrade-category">
+                                <h4>КОРОБКА ПЕРЕДАЧ</h4>
+                                <div class="upgrade-options">
+                                    <div class="upgrade-option" data-upgrade="transmission" data-level="1">
+                                        <span class="level">Уровень 1</span>
+                                        <span class="price">+ $4,000</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="transmission" data-level="2">
+                                        <span class="level">Уровень 2</span>
+                                        <span class="price">+ $9,000</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="transmission" data-level="3">
+                                        <span class="level">Уровень 3</span>
+                                        <span class="price">+ $18,000</span>
+                                    </div>
+                                    <div class="upgrade-option" data-upgrade="transmission" data-level="4">
+                                        <span class="level">Уровень 4</span>
+                                        <span class="price">+ $32,000</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Правая панель - предпросмотр и итог -->
+                <div class="config-preview">
+                    <div class="preview-container">
+                        <div class="car-preview" id="car-preview">
+                            <div class="preview-placeholder">
+                                <p>Выберите бренд и модель для просмотра</p>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-panel">
+                            <h3>ВАША КОНФИГУРАЦИЯ</h3>
+                            <div class="summary-details">
+                                <div class="summary-item">
+                                    <span>Модель:</span>
+                                    <span id="summary-model">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Базовая цена:</span>
+                                    <span id="summary-baseprice">$0</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Двигатель:</span>
+                                    <span id="summary-engine">Уровень 0</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Тормоза:</span>
+                                    <span id="summary-brakes">Уровень 0</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Турбо:</span>
+                                    <span id="summary-turbo">Уровень 0</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Коробка:</span>
+                                    <span id="summary-transmission">Уровень 0</span>
+                                </div>
+                                <div class="summary-total">
+                                    <span>ИТОГО:</span>
+                                    <span id="summary-total">$0</span>
+                                </div>
+                            </div>
+                            <button class="order-button" id="order-button" onclick="openOrderModal()" disabled>ЗАКАЗАТЬ КОНФИГУРАЦИЮ</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно оформления заказа -->
+    <div id="orderModal" class="modal-overlay" style="display: none;">
+        <div class="modal-content order-modal">
+            <div class="modal-header">
+                <h2>Оформление заказа</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="orderForm" class="order-form">
+                    <div class="order-summary">
+                        <h3>Ваша конфигурация</h3>
+                        <div id="orderSummaryContent">
+                            <!-- Сюда подгрузится summary из конфигуратора -->
+                        </div>
+                    </div>
+                    
+                    <div class="customer-info">
+                        <h3>Контактные данные</h3>
+                        <div class="form-group">
+                            <label for="customerName">Имя и Фамилия (RP имя)*</label>
+                            <input type="text" id="customerName" name="customerName" required 
+                                   placeholder="Например: Иван Иванов">
+                        </div>
+                        <div class="form-group">
+                            <label for="customerDiscord">Discord username*</label>
+                            <input type="text" id="customerDiscord" name="customerDiscord" required 
+                                   placeholder="Например: ivanov#1234">
+                        </div>
+                        <div class="form-group">
+                            <label for="customerComment">Комментарий к заказу</label>
+                            <textarea id="customerComment" name="customerComment" 
+                                      placeholder="Пожелания по времени получения, особые требования и т.д."></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="button" class="cancel-btn" onclick="closeOrderModal()">Отмена</button>
+                        <button type="submit" class="submit-order-btn">
+                            <span>Отправить заявку</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="configurator.js"></script>
+</body>
+</html>
